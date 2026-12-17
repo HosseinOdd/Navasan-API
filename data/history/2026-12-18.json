@@ -1,0 +1,102 @@
+{
+  "date": "2026-12-18",
+  "timestamp": "2026-12-18T02:06:34.792770+03:30",
+  "fiat": null,
+  "gold": {
+    "xau": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 1064775070,
+      "date": 1797546620
+    },
+    "usd_xau": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": "3694.57",
+      "date": 1797546620
+    },
+    "bub_sekkeh": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 2892420,
+      "date": 1797546620
+    },
+    "bub_bahar": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": -2577580,
+      "date": 1797546620
+    },
+    "bub_nim": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 7696610,
+      "date": 1797546620
+    },
+    "bub_rob": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 9833310,
+      "date": 1797546620
+    },
+    "bub_18ayar": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": -535330,
+      "date": 1797546620
+    },
+    "bub_gerami": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 5160020,
+      "date": 1797546620
+    },
+    "sekkeh": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 253500000,
+      "date": 1797546620
+    },
+    "bahar": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 248000000,
+      "date": 1797546620
+    },
+    "nim": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 133000000,
+      "date": 1797546620
+    },
+    "rob": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 72500000,
+      "date": 1797546620
+    },
+    "18ayar": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 25139660,
+      "date": 1797546620
+    },
+    "abshodeh": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 108900000,
+      "date": 1797546620
+    },
+    "gerami": {
+      "change_val": 0,
+      "change_pct": 0,
+      "value": 36000000,
+      "date": 1797546620
+    },
+    "bub_abshodeh": {
+      "change_val": 0,
+      "change_pct": 0,
+      "date": 1797546620
+    }
+  }
+}
